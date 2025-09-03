@@ -1,0 +1,398 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+
+    header h1 span {
+      color: #1e90ff;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    nav a:hover,
+    nav a.activo {
+      color: #1e90ff;
+    }
+
+    .boletin {
+      background: #333;
+      color: white;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .boletin h2 {
+      font-size: 18px;
+    }
+
+    .boletin form {
+      display: flex;
+    }
+
+    .boletin input {
+      padding: 8px;
+      border: none;
+      width: 250px;
+    }
+
+    .boletin button {
+      padding: 8px 15px;
+      border: none;
+      background: #e74c3c;
+      color: white;
+      cursor: pointer;
+    }
+
+    .contenedor {
+      display: flex;
+      padding: 40px 50px;
+      gap: 30px;
+    }
+
+    .nosotros {
+      flex: 2;
+    }
+
+    .nosotros h2 {
+      margin-bottom: 15px;
+    }
+
+    .nosotros p {
+      margin-bottom: 15px;
+      line-height: 1.6;
+    }
+
+    .caja {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      margin-bottom: 20px;
+    }
+
+    .nosotros img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .lateral {
+      flex: 1;
+    }
+
+    .lateral .caja {
+      margin-bottom: 0;
+    }
+
+    footer {
+      text-align: center;
+      background: #1e90ff;
+      color: white;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    -------------------------------------------------------
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+
+    header h1 span {
+      color: #1e90ff;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    nav a:hover,
+    nav a.activo {
+      color: #1e90ff;
+    }
+
+    /* Barra subscripción */
+    .boletin {
+      background: #333;
+      color: white;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .boletin h2 {
+      font-size: 18px;
+    }
+
+    .boletin form {
+      display: flex;
+    }
+
+    .boletin input {
+      padding: 8px;
+      border: none;
+      width: 250px;
+    }
+
+    .boletin button {
+      padding: 8px 15px;
+      border: none;
+      background: #e74c3c;
+      color: white;
+      cursor: pointer;
+    }
+
+    /* Contenido principal */
+    .contenedor {
+      display: flex;
+      padding: 40px 50px;
+      gap: 30px;
+    }
+
+    .contacto {
+      flex: 2;
+    }
+
+    .contacto h2 {
+      margin-bottom: 15px;
+    }
+
+    .formulario label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .formulario input,
+    .formulario textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+    }
+
+    .formulario textarea {
+      resize: none;
+      height: 120px;
+    }
+
+    .formulario button {
+      margin-top: 15px;
+      padding: 12px;
+      width: 100%;
+      border: none;
+      background: #e74c3c;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .lateral {
+      flex: 1;
+    }
+
+    .caja {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      margin-bottom: 20px;
+    }
+
+    .mapa img {
+      width: 100%;
+      border: 1px solid #ccc;
+    }
+
+    footer {
+      text-align: center;
+      background: #1e90ff;
+      color: white;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    ----------------------------------------------------
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+    }
+
+    header h1 {
+      font-size: 22px;
+    }
+
+    header h1 span {
+      color: #1e90ff;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+
+    nav a:hover,
+    nav a.activo {
+      color: #1e90ff;
+    }
+
+    /* Barra subscripción */
+    .boletin {
+      background: #333;
+      color: white;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .boletin h2 {
+      font-size: 18px;
+    }
+
+    .boletin form {
+      display: flex;
+    }
+
+    .boletin input {
+      padding: 8px;
+      border: none;
+      width: 250px;
+    }
+
+    .boletin button {
+      padding: 8px 15px;
+      border: none;
+      background: #e74c3c;
+      color: white;
+      cursor: pointer;
+    }
+
+    /* Contenido principal */
+    .contenedor {
+      display: flex;
+      padding: 40px 50px;
+      gap: 30px;
+    }
+
+    .servicios {
+      flex: 2;
+    }
+
+    .servicios h2 {
+      margin-bottom: 15px;
+    }
+
+    .card {
+      background: #eee;
+      padding: 15px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+
+    .card span {
+      font-weight: bold;
+    }
+
+    .lateral {
+      flex: 1;
+    }
+
+    .caja {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+    }
+
+    footer {
+      text-align: center;
+      background: #1e90ff;
+      color: white;
+      padding: 15px;
+      margin-top: 20px;
+    }

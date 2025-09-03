@@ -1,0 +1,65 @@
+.navegador1 {
+  background-color: black;
+  display:flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  align-content: center;
+}
+.diseño{
+  color: aliceblue;
+}
+.multi{
+  color:  rgb(19, 166, 240);
+}
+.inicio{
+  color:  rgb(19, 166, 240);
+}
+.noso{
+  color: aliceblue;
+}
+.navegador2{
+  align-content: center;
+}
+.inicio{
+  display:flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.inicio h3{
+  color: aliceblue;
+}
+.suscri{
+  background-color: black;
+}
+
+.disemul{
+  gap: 0px;
+  display: flex;
+    flex-wrap: wrap;
+}
+hr{
+  display: flex;
+  border: none;
+  background-color: rgb(19, 166, 240);
+  height: 5px;
+  margin: 0px 0;
+}
+.hero img{
+   width: 100%;
+   border: 1px solid #ccc;
+   height: 500px;  
+}
+.letra h2{
+ width: 1000px;
+ font-size: 18px;
+ margin-top: -300px;
+ margin-bottom: 200px;
+}
+.boletin{
+ background-color: black; 
+}
+.suscri{
+  font-size: 20px;
+  background-color: black;
+}
+
